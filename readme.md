@@ -39,7 +39,7 @@ If only one non-system user exists:
 - Shows all normal system users
 - Marks sudo users as:
 
-User Display
+### User Display
 
 Users read from /etc/passwd (UID >= 1000)
 Sudoers marked as: [sudoer]
@@ -48,7 +48,7 @@ Already-sudo users cannot be selected in add mode
 Example:
 nokel [sudoer]
 
-Paging Support
+### Paging Support
 
 Automatically paginates long lists
 Controls:
@@ -56,19 +56,19 @@ n = next page
 p = previous page
 x = exit
 
-CLI MODE
+### CLI MODE
 
 Add user:
-./sudoers -a username
+`./sudoers -a username`
 
 Remove user:
-./sudoers -r username
+`./sudoers -r username`
 
 Also supports:
-./sudoers -a --username
-./sudoers -r --username
+`./sudoers -a --username`
+`./sudoers -r --username`
 
-REQUIREMENTS
+### REQUIREMENTS
 
 Debian/Ubuntu Linux
 sudo installed
@@ -76,7 +76,7 @@ permissions for:
 usermod
 gpasswd
 
-INSTALLATION
+### INSTALLATION
 
 chmod +x sudoers
 
@@ -94,7 +94,7 @@ Add:
 Remove:
 ./sudoers -r nokel
 
-HOW IT WORKS
+### HOW IT WORKS
 
 Uses sudo (or wheel) group
 Reads users from /etc/passwd
@@ -102,23 +102,16 @@ Adds/removes via:
 usermod -aG sudo user
 gpasswd -d user sudo
 
-SAFETY NOTES
+### SAFETY NOTES
 
 Requires sudo privileges
 Does NOT edit /etc/sudoers directly
 
-EXAMPLE OUTPUT
+### EXAMPLE OUTPUT
 
-There is only one person on the system (nokel),
+There is only one person on the system (user),
 this person is not on the sudoers list, do you want to add them? y/n
 
 y
 
-Added (nokel) to sudoers list
-
-LICENSE
-Free to use for personal/admin automation.
-No warranty provided.
-EOF
-
-echo "README.md generated successfully."
+Added (user) to sudoers list
